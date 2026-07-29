@@ -216,3 +216,31 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Entorno virtual
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Datos (para no subir archivos grandes)
+data/*.csv
+data/*.json
+data/*.pkl
+
+# Variables de entorno (API keys)
+.env
+.env.local
+
+.env
+node_modules/
