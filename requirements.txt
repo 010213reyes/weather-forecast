@@ -1,11 +1,4 @@
 
----
-
-## 5. Crear el archivo requirements.txt
-
-Crea el archivo `requirements.txt` con las siguientes dependencias:
-
-```txt
 pandas==2.2.3
 numpy==1.26.4
 matplotlib==3.10.0
